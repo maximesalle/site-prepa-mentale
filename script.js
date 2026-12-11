@@ -130,3 +130,13 @@ mainNav?.querySelectorAll("a").forEach((link) => {
   mobile.addEventListener("change", positionPanel);
   positionPanel();
 })();
+
+document.addEventListener("click", event => {
+  const booking = event.target.closest(
+    '[data-cal-link="maximesalle/bilan-offert"]'
+  );
+
+  if (booking) {
+    gtag("event", "clic_bilan_offert");
+  }
+});

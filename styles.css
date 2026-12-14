@@ -2052,7 +2052,7 @@ background: rgba(245, 236, 66, 0.7);
 #accueil .signature-mental { position:relative; z-index:0; color:#8d6195; font-family:Georgia,serif; font-size:inherit; font-weight:400; white-space:nowrap; }
 #accueil .signature-mental::after { content:""; position:absolute; height:.12em; bottom:.06em; left:-.025em; right:-.045em; z-index:-1; background: #f5ec42; transform:rotate(-1.7deg); }
 #accueil .signature-question { color:#dc7469; }
-#accueil .signature-description { max-width:480px; margin:0; font-family:inherit; font-size:clamp(14px,1.15vw,17px); line-height:1.55; color:#665a63; }
+#accueil .signature-description { max-width: none; width:100% margin:0; font-family:inherit; font-size:clamp(14px,1.15vw,17px); line-height:1.55; color:#665a63; }
 #accueil .signature-description strong { color:#342b35; font-weight:650; }
 #accueil .signature-bottom { max-width:660px; padding-top:20px; border-top:1px solid #d8cbd4; }
 #accueil .signature-bottom-heading { display:flex; align-items:baseline; justify-content:space-between; gap:15px; margin-bottom:17px; }

@@ -430,9 +430,9 @@ html {
   text-align: left;
 }
 
-.situations-editorial #situation-description,
-.situations-editorial #situation-tools-text,
-.situations-editorial #situation-outcome-text {
+.situations-editorial .situation-description,
+.situations-editorial .situation-tools-text,
+.situations-editorial .situation-outcome-text {
   margin: 0;
   font-family: var(--sans);
   font-size: 15px;
@@ -460,7 +460,7 @@ html {
   border-top: 1px solid rgba(48, 38, 49, 0.18);
 }
 
-.situations-editorial #situation-outcome-text {
+.situations-editorial .situation-outcome-text {
   font-weight: 500;
 }
 
@@ -1650,7 +1650,7 @@ html {
   background: none;
 }
 
-#situations #situation-outcome-text {
+#situations .situation-outcome-text {
   margin-top: 8px;
 }
 
@@ -2415,4 +2415,8 @@ color: #8d6a9f;
   .legal-page h1 {
     margin-bottom: 45px;
   }
+}
+
+.situation-content[hidden] {
+  display: none !important;
 }
